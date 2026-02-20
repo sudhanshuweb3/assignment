@@ -1,0 +1,8 @@
+[
+  {"user": "alice", "amount": 50, "category": "food", "status": "completed"},
+  {"user": "alice", "amount": -10, "category": "food", "status": "completed"},
+  {"user": "bob", "amount": 30, "category": "travel", "status": "completed"},
+  {"user": "alice", "amount": 70, "category": "travel", "status": "completed"},
+  {"user": "bob", "amount": 20, "category": "food", "status": "pending"},
+  {"user": "charlie", "amount": 40, "category": "food", "status": "completed"}
+]
